@@ -33,10 +33,6 @@ params:
         
         - My industry experience spans energy, healthcare, manufacturing, and human resources."
 
-    socialIcons:
-        - name: "Linkedin"
-          url: "https://linkedin.com/in/imrohan"
-
 outputs:
   home:
     - HTML
